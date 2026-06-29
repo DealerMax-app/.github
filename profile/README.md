@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://dealermax.app/assets/dealermax-wordmark-light.png" alt="DealerMAX" width="240">
+<img src="https://raw.githubusercontent.com/DealerMax-app/.github/main/profile/assets/wordmark.png" alt="DealerMAX.app" width="300">
 
 # Il gestionale auto AI-native per concessionari
 
