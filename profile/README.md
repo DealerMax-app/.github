@@ -22,22 +22,12 @@ A *gestionale auto* dealer's data, exposed as clean, machine-readable surfaces:
 |---|---|---|---|
 | **Dealer Public API** | A dealer's own inventory + content, read-only REST | API key | [dealermax-public-api](https://github.com/DealerMax-app/dealermax-public-api) |
 | **MCP Server** | Keyless, network-wide search for AI agents | none | [dealermax-mcp](https://github.com/DealerMax-app/dealermax-mcp) |
-| **PartnerMAX Enterprise** | Multi-dealer, write-side workflows for approved partners | Partner key | [partnermax-python](https://github.com/DealerMax-app/partnermax-python) · [partnermax-node](https://github.com/DealerMax-app/partnermax-node) |
 
-### Official SDKs
-
-```sh
-pip install partnermax        # Python
-npm install partnermax        # TypeScript / Node.js
-```
-
-Generated from the OpenAPI contract and published to PyPI and npm. Full reference
-and quickstart at **[developers.dealermax.app](https://developers.dealermax.app)**.
+Full reference and quickstart at **[developers.dealermax.app](https://developers.dealermax.app)**.
 
 ### Open source here
 
 - **[dealermax-public-api](https://github.com/DealerMax-app/dealermax-public-api)** — canonical OpenAPI spec + runnable examples for the Dealer Public API
 - **[dealermax-mcp](https://github.com/DealerMax-app/dealermax-mcp)** — public, keyless MCP server for AI agents
-- **[partnermax-python](https://github.com/DealerMax-app/partnermax-python)** · **[partnermax-node](https://github.com/DealerMax-app/partnermax-node)** — official PartnerMAX SDKs
 
 <div align="center"><sub>Questions? <a href="mailto:support@dealermax.app">support@dealermax.app</a> · Security: <a href="mailto:security@dealermax.app">security@dealermax.app</a></sub></div>
